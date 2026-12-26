@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2ddfe14] - 2026-12-26 12:07:30 IST
+
+- **Progression**: `ced20a7` --> `2b6f081` --> `2ddfe14`
+- **Old Commit Hash**: `ced20a7`
+- **New Commit Hash**: `2ddfe14`
+- **Timestamp (IST)**: `2026-12-26 12:07:30 IST`
+- **Commit Message**: `feat(pages): publish ExamCalm web build for GitHub Pages`
+
+### Progression Summary
+Rebuilt the ExamCalm Flutter web app with --base-href=/APP/ so it renders properly at https://srideetsana22k24-afk.github.io/APP/.
+Published the compiled Flutter web bundle (index.html, main.dart.js, flutter_bootstrap.js, canvaskit/, assets/, icons/) to the repository root with .nojekyll so GitHub Pages serves the live app instead of Jekyll's README page.
+Updated Source-Code/web/index.html title/metadata to ExamCalm and replaced the root README.md placeholder with ExamCalm documentation and the live demo link.
+Preserved Source-Code/, apk/, setup/, and assets/README.md intact with zero collisions.
+
+### Keylogger Report
+No new keylogger log was generated for this session (the newest local log remains 2026-12-25__23-18-52.log, unrelated to coding).
+This GitHub Pages build and commit were created cleanly inside the Antigravity workspace and pushed directly to origin main.
+
+---
+
 ## [ced20a7] - 2026-12-26 11:05:10 IST
 
 - **Progression**: `0bc95d4` --> `ced20a7`
