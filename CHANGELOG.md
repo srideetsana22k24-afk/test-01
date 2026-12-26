@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4b08773] - 2026-12-26 12:35:20 IST
+
+- **Progression**: `2ddfe14` --> `f86d82f` --> `4b08773`
+- **Old Commit Hash**: `2ddfe14`
+- **New Commit Hash**: `4b08773`
+- **Timestamp (IST)**: `2026-12-26 12:35:20 IST`
+- **Commit Message**: `chore(pages): configure base href for test-01 GitHub Pages`
+
+### Progression Summary
+Updated root index.html base href from /APP/ to /test-01/ so the published ExamCalm Flutter web app loads cleanly at https://srideetsana22k24-afk.github.io/test-01/.
+Updated the live demo link in README.md and pointed origin to https://github.com/srideetsana22k24-afk/test-01.git.
+
+### Keylogger Report
+No new keylogger log was recorded for this session (the newest local log remains 2026-12-25__23-18-52.log, unrelated to coding).
+This configuration change was created cleanly in the Antigravity workspace for pushing to test-01.
+
+---
+
 ## [2ddfe14] - 2026-12-26 12:07:30 IST
 
 - **Progression**: `ced20a7` --> `2b6f081` --> `2ddfe14`
