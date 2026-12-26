@@ -2,7 +2,7 @@
 
 A calm, reassuring student wellness & revision routine app built with **Flutter (Material 3)**.
 
-**Live App (GitHub Pages):** https://srideetsana22k24-afk.github.io/APP/
+**Live App (GitHub Pages):** https://srideetsana22k24-afk.github.io/test-01/
 
 ## Key Features
 
